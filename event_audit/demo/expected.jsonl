@@ -1,0 +1,3 @@
+{"case_id":"allow-tcp","action":"allow"}
+{"case_id":"deny-udp","action":"drop"}
+{"case_id":"deny-tcp","action":"drop"}

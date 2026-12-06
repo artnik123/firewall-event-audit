@@ -1,0 +1,2 @@
+{"event_id":"1","case_id":"allow-tcp","action":"allow"}
+{"event_id":"2","case_id":"deny-tcp","action":"allow"}
